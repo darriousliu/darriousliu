@@ -13,6 +13,31 @@
 
 </div>
 
+## 📊 GitHub Stats
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=darriousliu&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&ring_color=7F52FF&icon_color=7F52FF&title_color=A97BFF" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=darriousliu&show_icons=true&include_all_commits=true&theme=default&hide_border=true&ring_color=7F52FF&icon_color=7F52FF&title_color=7F52FF" />
+  <img alt="GitHub Stats" src="https://github-readme-stats-fast.vercel.app/api?username=darriousliu&show_icons=true&include_all_commits=true&theme=default&hide_border=true&ring_color=7F52FF&icon_color=7F52FF&title_color=7F52FF" height="175" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=darriousliu&layout=donut&langs_count=5&theme=github_dark&hide_border=true&title_color=A97BFF" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=darriousliu&layout=donut&langs_count=5&theme=default&hide_border=true&title_color=7F52FF" />
+  <img alt="Top Languages" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=darriousliu&layout=donut&langs_count=5&theme=default&hide_border=true&title_color=7F52FF" height="175" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=darriousliu&theme=github-dark-blue&hide_border=true&ring=7F52FF&fire=A97BFF&currStreakLabel=A97BFF" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=darriousliu&theme=default&hide_border=true&ring=7F52FF&fire=7F52FF&currStreakLabel=7F52FF" />
+  <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=darriousliu&theme=default&hide_border=true&ring=7F52FF&fire=7F52FF&currStreakLabel=7F52FF" height="165" />
+</picture>
+
+</div>
+
 ---
 
 ## 👨‍💻 关于我
